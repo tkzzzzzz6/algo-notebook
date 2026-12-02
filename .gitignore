@@ -23,3 +23,16 @@ workspace.json
 
 # mkdocs build output
 site/
+
+# 临时调试目录与文件
+.tmp_qs/
+tempCodeRunnerFile.*
+
+# 测试与缓存
+.pytest_cache/
+.ruff_cache/
+*.ptx
+*.o
+*.so
+*.pyd
+*.pyc
